@@ -1,0 +1,31 @@
+# GNS3 temporary / generated files
+*.pcap
+*.capture
+*.log
+*.txt   # often log-like console outputs
+snapshots/
+project-files/
+tmp/
+cache/
+crash/
+auto-snapshots/
+*.autosave
+*.backup
+*.old
+*.swp
+*.swo
+
+# Common large binary files (disk images, etc. — add if you have them locally)
+*.bin
+*.qcow2
+*.vmdk
+*.img
+*.ova
+*.iso
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*~
+.#*
+*.bak
